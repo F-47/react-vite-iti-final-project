@@ -1,16 +1,16 @@
-import { createBrowserRouter, RouterProvider } from "react-router-dom";
-import AuthLayout from "./layouts/AuthLayout";
-import AppLayout from "./layouts/AppLayout";
-import Login from "./pages/login";
-import Users from "./pages/users";
-import UserDetails from "./pages/user";
-import Home from "./pages/home";
-import "./App.css";
 import { Provider } from "react-redux";
-import { store } from "./store";
+import { createBrowserRouter, RouterProvider } from "react-router-dom";
+import "./App.css";
+import AppLayout from "./layouts/AppLayout";
+import AuthLayout from "./layouts/AuthLayout";
+import Home from "./pages/home";
+import Login from "./pages/login";
 import Notes from "./pages/notes";
 import SimpleAnalytics from "./pages/simpleAnalytics";
+import UserDetails from "./pages/user";
+import Users from "./pages/users";
 import WeatherWidget from "./pages/weatherWidget";
+import { store } from "./store";
 
 const router = createBrowserRouter([
   {

@@ -1,11 +1,5 @@
 import { useEffect } from "react";
-import {
-  Outlet,
-  Link,
-  useNavigate,
-  useParams,
-  useLocation,
-} from "react-router-dom";
+import { Link, Outlet, useLocation, useNavigate } from "react-router-dom";
 
 const links = [
   { label: "Home", link: "/" },
